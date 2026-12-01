@@ -64,5 +64,124 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-eTheRNA is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+eTheRNA (Etherna) is a decentralized Web3 video platform that enables creators to store, share, and monetize video content on a peer‑to‑peer network. The service provides an on‑chain gateway, analytics, and a public API for accessing video metadata, streaming URLs, and user interactions. Etherna aims to give creators control over their media without reliance on centralized platforms, offering tools for content discovery, playlist management, and community engagement. The platform is in active alpha development, with open documentation and a public API for integration.
+
+**Areas:** Company · Web3 · Video · Decentralized · Platform
+
+## eTheRNA on APIs.io
+
+Everything profiled for eTheRNA is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/etherna/](https://apis.io/providers/etherna/)** — or go straight to one of the APIs or properties below.
+
+### APIs (25)
+
+- [eTheRNA ACT API](https://apis.io/apis/etherna/etherna-act-api/) — The ACT API from eTheRNA — 2 operation(s) for act.
+- [eTheRNA Balance API](https://apis.io/apis/etherna/etherna-balance-api/) — The Balance API from eTheRNA — 5 operation(s) for balance.
+- [eTheRNA Bytes API](https://apis.io/apis/etherna/etherna-bytes-api/) — The Bytes API from eTheRNA — 2 operation(s) for bytes.
+- [eTheRNA BZZ API](https://apis.io/apis/etherna/etherna-bzz-api/) — The BZZ API from eTheRNA — 3 operation(s) for bzz.
+- [eTheRNA Chequebook API](https://apis.io/apis/etherna/etherna-chequebook-api/) — The Chequebook API from eTheRNA — 7 operation(s) for chequebook.
+- [eTheRNA Chunk API](https://apis.io/apis/etherna/etherna-chunk-api/) — The Chunk API from eTheRNA — 3 operation(s) for chunk.
+- [eTheRNA Connectivity API](https://apis.io/apis/etherna/etherna-connectivity-api/) — The Connectivity API from eTheRNA — 8 operation(s) for connectivity.
+- [eTheRNA Envelope API](https://apis.io/apis/etherna/etherna-envelope-api/) — The Envelope API from eTheRNA — 1 operation(s) for envelope.
+- [eTheRNA Feed API](https://apis.io/apis/etherna/etherna-feed-api/) — The Feed API from eTheRNA — 1 operation(s) for feed.
+- [eTheRNA GSOC API](https://apis.io/apis/etherna/etherna-gsoc-api/) — The GSOC API from eTheRNA — 1 operation(s) for gsoc.
+- [eTheRNA Logging API](https://apis.io/apis/etherna/etherna-logging-api/) — The Logging API from eTheRNA — 2 operation(s) for logging.
+- [eTheRNA Node Status API](https://apis.io/apis/etherna/etherna-node-status-api/) — The Node Status API from eTheRNA — 3 operation(s) for node status.
+- [eTheRNA Pinning API](https://apis.io/apis/etherna/etherna-pinning-api/) — The Pinning API from eTheRNA — 3 operation(s) for pinning.
+- [eTheRNA Postage Stamps API](https://apis.io/apis/etherna/etherna-postage-stamps-api/) — The Postage Stamps API from eTheRNA — 7 operation(s) for postage stamps.
+- [eTheRNA Postal Service for Swarm API](https://apis.io/apis/etherna/etherna-postal-service-for-swarm-api/) — The Postal Service for Swarm API from eTheRNA — 2 operation(s) for postal service for swarm.
+- [eTheRNA R Chash API](https://apis.io/apis/etherna/etherna-rchash-api/) — The RChash API from eTheRNA — 1 operation(s) for rchash.
+- [eTheRNA Redistribution State API](https://apis.io/apis/etherna/etherna-redistributionstate-api/) — The RedistributionState API from eTheRNA — 1 operation(s) for redistributionstate.
+- [eTheRNA Settlements API](https://apis.io/apis/etherna/etherna-settlements-api/) — The Settlements API from eTheRNA — 3 operation(s) for settlements.
+- [eTheRNA Single owner chunk API](https://apis.io/apis/etherna/etherna-single-owner-chunk-api/) — The Single owner chunk API from eTheRNA — 1 operation(s) for single owner chunk.
+- [eTheRNA Staking API](https://apis.io/apis/etherna/etherna-staking-api/) — The Staking API from eTheRNA — 3 operation(s) for staking.
+- [eTheRNA Status API](https://apis.io/apis/etherna/etherna-status-api/) — The Status API from eTheRNA — 5 operation(s) for status.
+- [eTheRNA Stewardship API](https://apis.io/apis/etherna/etherna-stewardship-api/) — The Stewardship API from eTheRNA — 1 operation(s) for stewardship.
+- [eTheRNA Tag API](https://apis.io/apis/etherna/etherna-tag-api/) — The Tag API from eTheRNA — 2 operation(s) for tag.
+- [eTheRNA Transaction API](https://apis.io/apis/etherna/etherna-transaction-api/) — The Transaction API from eTheRNA — 2 operation(s) for transaction.
+- [eTheRNA Wallet API](https://apis.io/apis/etherna/etherna-wallet-api/) — The Wallet API from eTheRNA — 2 operation(s) for wallet.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [eTheRNA Agentic Access](https://apis.io/agentic-access/etherna/etherna-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [eTheRNA API Rules](https://apis.io/rules/etherna/etherna-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [eTheRNA Domain Security](https://apis.io/security/etherna/etherna-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://etherna.io/)
+- [Documentation](https://docs.etherna.io/)
+- [GitHub](https://github.com/Etherna)
+
+## API Evangelist rating
+
+**Kin Score 27.3** — thin · rubric 0.27.0 · scored 2026-12-01
+
+| Facet | Score |
+|---|---|
+| Discoverability | 53.6 |
+| Contract quality | 36.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 5.3 |
+| Developer ergonomics | 16.7 |
+| Access clarity | 0.0 |
+
+**Agent readiness 28.1** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/etherna/](https://apis.io/providers/etherna/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for eTheRNA: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/etherna/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
